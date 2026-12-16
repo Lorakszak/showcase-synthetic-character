@@ -75,7 +75,7 @@
       never will be pixel perfect, it can be good enough.</p>
 
     <div class="pipe">
-      <div class="pipe-step"><div class="n">01</div><h4>Reference generation</h4><p>Nano Banana Pro (2K, 9:16) on Higgsfield, identity locked to a canonical hero + ground-truth face/body set.</p></div>
+      <div class="pipe-step"><div class="n">01</div><h4>Reference generation</h4><p>Nano Banana Pro (2K, 9:16), identity locked to a canonical hero + ground-truth face/body set.</p></div>
       <div class="pipe-step"><div class="n">02</div><h4>Photoreal edit</h4><p>Qwen Rapid AIO v23, text-driven editing tuned for photorealism: skin texture, framing, scene.</p></div>
       <div class="pipe-step"><div class="n">03</div><h4>Head segmentation</h4><p>SAM3 in ComfyUI segments the head, 1:1 square crop, geometry written to JSON.</p></div>
       <div class="pipe-step"><div class="n">04</div><h4>Hi-res face inpaint</h4><p>Crop re-rendered at higher resolution against the original face reference.</p></div>

@@ -71,9 +71,9 @@ main a.btn-primary { color: var(--bg); }
 .pipe-step p { font-size: .8rem; color: var(--text-dim); line-height: 1.5; }
 
 /* ---------- one image, step by step ---------- */
-.walk { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; max-width: 760px; }
+.walk { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
 .walk figure { position: relative; background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; overflow: visible; min-width: 0; }
-.walk figure:not(:nth-child(3n))::after { content: "\2192"; position: absolute; right: -13px; top: 120px; color: var(--text-muted); font-size: 1rem; z-index: 2; background: var(--bg); border-radius: 50%; width: 14px; text-align: center; line-height: 14px; }
+.walk figure:not(:last-child)::after { content: "\2192"; position: absolute; right: -13px; top: 120px; color: var(--text-muted); font-size: 1rem; z-index: 2; background: var(--bg); border-radius: 50%; width: 14px; text-align: center; line-height: 14px; }
 .walk .n { font-family: var(--mono); font-size: .72rem; color: var(--text-muted); padding: 10px 12px 8px; }
 .walk img { width: 100%; aspect-ratio: 3/4; object-fit: contain; background: transparent; cursor: zoom-in; transition: opacity .2s; }
 .walk img:hover { opacity: .85; }
@@ -299,4 +299,5 @@ main .table th.num { text-align: right; }
 .table-wrap { overflow-x: auto; }
 @media (max-width: 600px) { main .table th, main .table td { padding: 9px 8px; } main .table th { letter-spacing: .1em; } }
 @media (max-width: 860px) { .cards { grid-template-columns: 1fr; } }
-@media (max-width: 700px) { .rest-grid { grid-template-columns: 1fr; } .walk figure::after { display: none; } }
+@media (max-width: 700px) { .rest-grid { grid-template-columns: 1fr; } }
+@media (max-width: 1000px) { .walk figure::after { display: none; } }
